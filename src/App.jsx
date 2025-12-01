@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
 
-const API_URL =
-  import.meta.env.VITE_API_URL || "http://localhost:5000";
+const API_URL = "https://task-manager-backend-1-te1c.onrender.com";
+
+
 
 export default function App() {
   const [tasks, setTasks] = useState([]);
